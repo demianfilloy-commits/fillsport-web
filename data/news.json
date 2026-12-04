@@ -1,5 +1,24 @@
 [
   {
+    "id": "argentina-clasifica-mundial-2027",
+    "date": "2026-11-29",
+    "player": "Gonzalo Bressan",
+    "players": [
+      "Gonzalo Bressan",
+      "Juan Pablo Vaulet"
+    ],
+    "title_es": "¡Felicitaciones! Bressan y Vaulet, al Mundial de Qatar 2027 con Argentina",
+    "title_en": "Congratulations! Bressan and Vaulet qualify for the Qatar 2027 World Cup with Argentina",
+    "title_it": "Congratulazioni! Bressan e Vaulet al Mondiale di Qatar 2027 con l'Argentina",
+    "text_es": "La Selección Argentina venció 85-68 a Canadá en un Espacio DAM de Zárate colmado y selló su clasificación a la Copa del Mundo de Qatar 2027, a dos fechas del cierre. Gonzalo Bressan y Juan Pablo Vaulet fueron parte del plantel y sumaron minutos y puntos en los dos partidos de la ventana, ante Bahamas y Canadá. Desde FILLSPORT los felicitamos por el logro. Argentina vuelve a un Mundial tras la ausencia de 2023: la cita será del 27 de agosto al 12 de septiembre de 2027 en Doha.",
+    "text_en": "Argentina beat Canada 85-68 at a packed Espacio DAM in Zárate to seal qualification for the Qatar 2027 World Cup with two rounds to spare. Gonzalo Bressan and Juan Pablo Vaulet were part of the squad and contributed minutes and points in both games of the window, against Bahamas and Canada. FILLSPORT congratulates them on the achievement. Argentina returns to a World Cup after missing out in 2023: the tournament runs from 27 August to 12 September 2027 in Doha.",
+    "text_it": "L'Argentina ha battuto il Canada 85-68 in un Espacio DAM di Zárate gremito, conquistando la qualificazione alla Coppa del Mondo di Qatar 2027 con due giornate di anticipo. Gonzalo Bressan e Juan Pablo Vaulet hanno fatto parte del roster, con minuti e punti in entrambe le gare della finestra, contro Bahamas e Canada. FILLSPORT si congratula con loro. L'Argentina torna a un Mondiale dopo l'assenza del 2023: appuntamento dal 27 agosto al 12 settembre 2027 a Doha.",
+    "link": "https://www.infobae.com/deportes/2026/11/30/la-seleccion-argentina-de-basquet-vencio-a-canada-y-se-clasifico-al-mundial-de-qatar-2027/",
+    "link2": "https://www.argentina.basketball/portada/noticia/36347/la-seleccion-argentina-sello-su-clasificacion-a-la-copa-del-mundo-de-qatar-2027",
+    "video": "",
+    "image": ""
+  },
+  {
     "id": "filloy-pistoia-2026",
     "date": "2026-09-17",
     "player": "Ariel Filloy",
@@ -26,7 +45,11 @@
     "text_it": "L'Argentina ha perso 97-92 a Quebec City dopo aver condotto di 17 punti. Juan Pablo Vaulet ha dato esecuzione vicino a canestro nella rimonta dell'ultimo quarto, mentre Gonzalo Bressan ha inciso dalla panchina con il lavoro negli aiuti difensivi durante il parziale di 24-5 del primo quarto. Laprovíttola migliore con 31 punti e 8/12 da tre.",
     "link": "https://basquetplus.com/argentina-canada-ventana-fiba-resumen-nicolas-laprovittola-lu-dort-nickeil-alexander-walker-analisis",
     "video": "https://youtu.be/nuYyZr7Pd_M",
-    "image": ""
+    "image": "",
+    "players": [
+      "Juan Pablo Vaulet",
+      "Gonzalo Bressan"
+    ]
   },
   {
     "id": "bressan-puerto-rico-ventana-agosto-2026",
@@ -180,7 +203,11 @@
     "text_it": "Pablo Prigioni ha confermato i 14 giocatori della Nazionale Argentina per la terza finestra delle Qualificazioni al Mondiale di Qatar 2027. Gonzalo Bressan e Juan Pablo Vaulet erano entrambi in lista per le sfide contro Uruguay (2/7, Montevideo) e Panama (5/7, Città di Panama).",
     "link": "https://www.infobrisas.com/noticias/2026/06/30/99934-confirman-los-14-convocados-para-enfrentar-a-uruguay-y-panama",
     "video": "",
-    "image": ""
+    "image": "",
+    "players": [
+      "Gonzalo Bressan",
+      "Juan Pablo Vaulet"
+    ]
   },
   {
     "id": "bressan-atenas-2026",

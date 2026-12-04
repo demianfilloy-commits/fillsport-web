@@ -185,8 +185,13 @@ function formatDate(dateStr) {
   return `${d.getDate()} ${m[d.getMonth()]} ${d.getFullYear()}`;
 }
 
+// una noticia puede involucrar a varios jugadores: usa "players" si existe, si no "player"
+function playersOf(n) {
+  return Array.isArray(n.players) && n.players.length ? n.players : [n.player];
+}
+
 function buildFilters(news) {
-  const players = [...new Set(news.map(n => n.player))].sort();
+  const players = [...new Set(news.flatMap(playersOf))].sort();
   const bar = document.getElementById('filterBar');
   // remove old player buttons
   bar.querySelectorAll('[data-player]:not([data-player="all"])').forEach(b => b.remove());
@@ -211,7 +216,7 @@ function setFilter(player) {
 function renderNews() {
   const feed = document.getElementById('newsFeed');
   const countEl = document.getElementById('newsCount');
-  const filtered = activePlayer === 'all' ? allNews : allNews.filter(n => n.player === activePlayer);
+  const filtered = activePlayer === 'all' ? allNews : allNews.filter(n => playersOf(n).includes(activePlayer));
   const lang = currentLang;
 
   countEl.innerHTML = `<span>${filtered.length}</span> ${t('results_players')}`;
@@ -236,7 +241,7 @@ function renderNews() {
       <div class="news-card-top">
         <div class="news-meta">
           <span class="news-date">${formatDate(n.date)}</span>
-          <span class="news-player-tag">${n.player}</span>
+          ${playersOf(n).map(p => `<span class="news-player-tag">${p}</span>`).join('')}
         </div>
       </div>
       <div class="news-title">${title}</div>
